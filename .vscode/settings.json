@@ -1,0 +1,7 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "ExamenTemperaturas/lib/jfreechart-1.5.4.jar",
+        "ExamenTemperaturas/lib/jfreesvg-3.3.jar"
+    ]
+}
